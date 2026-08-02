@@ -13,7 +13,9 @@
     distrobox
     # eww
     helix
+    peaclock
     # nodePackages.peerflix
+    tty-clock
     # nodePackages_latest.webtorrent-cli
 
     # (builtins.getFlake "github:0xc000022070/zen-browser-flake").packages.${builtins.currentSystem}.default
