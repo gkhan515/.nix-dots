@@ -12,23 +12,28 @@
   system.primaryUser = "gkhan";
 
   environment.systemPackages = with pkgs; [
+    ani-cli
     btop
     cmake
     cmatrix
     dotnetCorePackages.sdk_9_0-bin
+    go
     home-manager
     htop
     jdk
     # zulu # java
     # ladybird
+    rustup
     texliveFull
     mpv
     neovim
-    nodePackages.serve
+    nnn
+    serve
+    opencode
     starship
     tmux
     yt-dlp
-    zathura
+    # zathura
   ];
 
   homebrew = {
@@ -38,6 +43,7 @@
     };
     brews = [
       "emacs-plus@29"
+      "gcc@15"
       "git-lfs"
       "sdl3"
       "sdl3_ttf"
@@ -56,6 +62,7 @@
       "ipe"
       "kitty"
       "libreoffice"
+      "localsend"
       "obsidian"
       "onyx"
       "openmtp"
