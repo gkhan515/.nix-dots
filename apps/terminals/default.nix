@@ -16,6 +16,7 @@
       cursor-style-blink = false;
       cursor-text = "#000000";
       gtk-single-instance = true;
+      font-size = "14";
     };
   };
 
@@ -33,13 +34,13 @@
     '';
   };
 
-  programs.wezterm = {
-    enable = true;
-    package = pkgs.emptyDirectory;
-    extraConfig = ''
-      return {
-        hide_tab_bar_if_only_one_tab = true
-      }
-    '';
-  };
+  # programs.wezterm = {
+  #   enable = true;
+  #   package = pkgs.emptyDirectory;
+  #   extraConfig = ''
+  #     return {
+  #       hide_tab_bar_if_only_one_tab = true
+  #     }
+  #   '';
+  # };
 }
