@@ -3,6 +3,7 @@
 {
   imports = [
     ../../styles/macos.nix
+    ../../apps/nvim/lua
     ../../apps/terminals
     ../../apps/tmux.nix
     # ../../apps/starship.nix
