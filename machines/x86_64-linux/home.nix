@@ -12,6 +12,7 @@
     ../../apps/extras.nix
     ../../apps/shells
     ../../wm/hyprland.nix
+    ../../apps/nvim/lua
   ];
 
   # Home Manager needs a bit of information about you and the paths it should
