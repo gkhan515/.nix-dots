@@ -28,6 +28,7 @@
         modules = [
           ./machines/x86_64-linux/configuration.nix
           home-manager.nixosModules.default
+          inputs.stylix.nixosModules.stylix
         ];
       };
 
