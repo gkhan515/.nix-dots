@@ -11,7 +11,6 @@
     killall
     mpv
     neovim
-    nodejs_20
     ntfs3g
     pavucontrol
     python3
