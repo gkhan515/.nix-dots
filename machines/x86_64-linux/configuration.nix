@@ -9,16 +9,6 @@
     ../../styles/stylix.nix
   ];
 
-  home-manager = {
-    extraSpecialArgs = { inherit inputs; };
-    users = {
-      gkhan = import ./home.nix;
-    };
-    backupFileExtension = "BAK";
-  };
-
-  # system.copySystemConfiguration = true;
-
   boot.loader.systemd-boot.enable = true;
   boot.loader.grub.device = "nodev";
   boot.loader.grub.efiSupport = true;

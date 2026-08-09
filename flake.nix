@@ -37,6 +37,11 @@
       let
         p = nixpkgs.legacyPackages;
       in {
+      default = home-manager.lib.homeManagerConfiguration {
+        extraSpecialArgs = { inherit inputs; };
+        pkgs = p."x86_64-linux";
+        modules = [ ./machines/x86_64-linux/home.nix ];
+      };
       darwin = home-manager.lib.homeManagerConfiguration {
         extraSpecialArgs = { inherit inputs; };
         pkgs = p."aarch64-darwin";

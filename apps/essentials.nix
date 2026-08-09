@@ -8,6 +8,7 @@
     firefox
     git
     htop
+    home-manager
     killall
     mpv
     neovim
