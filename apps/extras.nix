@@ -14,6 +14,7 @@
     # eww
     helix
     peaclock
+    proton-vpn
     # nodePackages.peerflix
     tty-clock
     # nodePackages_latest.webtorrent-cli
