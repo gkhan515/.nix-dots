@@ -10,9 +10,10 @@
     
   imports = [
     ../../apps/extras.nix
+    ../../apps/nvim/lua
     ../../apps/shells
     ../../wm/hyprland.nix
-    ../../apps/nvim/lua
+    ../../styles/linux.nix
   ];
 
   # Home Manager needs a bit of information about you and the paths it should
