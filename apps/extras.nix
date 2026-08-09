@@ -10,7 +10,6 @@
     # ags
     cmatrix
     discord
-    distrobox
     # eww
     helix
     peaclock
