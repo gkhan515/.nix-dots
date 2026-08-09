@@ -1,6 +1,7 @@
 { config, pkgs, inputs, ... }: {
   imports = [
     ./hardware-configuration.nix
+    ../../system/homelab
     ../../system/my-defaults.nix
     ../../system/power-management.nix
     # ../../system/intel-hwdec.nix
@@ -95,7 +96,7 @@
 
   # Enable sound with pipewire.
   # sound.enable = true;
-  hardware.pulseaudio.enable = false;
+  services.pulseaudio.enable = false;
   security.rtkit.enable = true;
   services.pipewire = {
     enable = true;
