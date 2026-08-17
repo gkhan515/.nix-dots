@@ -10,9 +10,7 @@
     
   imports = [
     ../../apps/extras.nix
-    ../../apps/nvim/lua
-    ../../apps/shells
-    ../../wm/hyprland.nix
+#    ../../wm/hyprland.nix
     ../../styles/linux.nix
   ];
 

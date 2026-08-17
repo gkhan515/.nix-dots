@@ -2,6 +2,12 @@
 
 {
 
+  imports = [
+    ../apps/nvim/lua
+    ../apps/shells
+    ../apps/tmux.nix
+  ];
+
   home.sessionVariables = {
     EDITOR = "neovim";
   };
@@ -12,6 +18,7 @@
     discord
     # eww
     helix
+    opencode
     peaclock
     proton-vpn
     # nodePackages.peerflix
